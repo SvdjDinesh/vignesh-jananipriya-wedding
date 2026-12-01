@@ -5,8 +5,6 @@ import FamilyStory from "./components/FamilyStory.jsx";
 import WeddingDetails from "./components/WeddingDetails.jsx";
 import HiddenInvite from "./components/HiddenInvite.jsx";
 import Gallery from "./components/Gallery.jsx";
-import RsvpSection from "./components/RsvpSection.jsx";
-import NewHomeGift from "./components/NewHomeGift.jsx";
 import Footer from "./components/Footer.jsx";
 import MusicPlayer from "./components/MusicPlayer.jsx";
 
@@ -66,10 +64,6 @@ export default function App() {
         </div>
         <HiddenInvite />
         <Gallery />
-        <div className="shared-rsvp-background">
-          <RsvpSection />
-          <NewHomeGift />
-        </div>
         <Footer />
       </main>
       <IntroSplash

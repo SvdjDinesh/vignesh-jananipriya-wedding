@@ -5,16 +5,16 @@ import { ChevronLeft, ChevronRight, Heart, X } from "lucide-react";
 const BASE = import.meta.env.BASE_URL;
 
 const PHOTOS = [
-  { id: 1, src: `${BASE}four.webp`, title: "Forever" },
-  { id: 2, src: `${BASE}one.webp`, title: "Love" },
-  { id: 3, src: `${BASE}two.webp`, title: "Happiness" },
-  { id: 4, src: `${BASE}three.webp`, title: "Together" },
-  { id: 5, src: `${BASE}five.webp`, title: "Joy" },
-  { id: 6, src: `${BASE}four.webp`, title: "Forever" },
-  { id: 7, src: `${BASE}one.webp`, title: "Love" },
-  { id: 8, src: `${BASE}two.webp`, title: "Happiness" },
-  { id: 9, src: `${BASE}three.webp`, title: "Together" },
-  { id: 10, src: `${BASE}five.webp`, title: "Joy" },
+  { id: 1, src: `${BASE}genji_fort.jpeg`, title: "Forever" },
+  { id: 2, src: `${BASE}forest.jpeg`, title: "Love" },
+  { id: 3, src: `${BASE}pondy.jpeg`, title: "Happiness" },
+  { id: 4, src: `${BASE}beach.jpeg`, title: "Together" },
+  { id: 5, src: `${BASE}sun.jpeg`, title: "Joy" },
+  { id: 6, src: `${BASE}teashop.jpeg`, title: "Forever" },
+  { id: 7, src: `${BASE}flower.jpeg`, title: "Love" },
+  { id: 8, src: `${BASE}golden.jpeg`, title: "Happiness" },
+  { id: 9, src: `${BASE}nature.jpeg`, title: "Together" },
+  { id: 10, src: `${BASE}purple.jpeg`, title: "Joy" },
 ];
 
 const TOTAL = PHOTOS.length;
@@ -63,7 +63,7 @@ const Gallery = () => {
         transition={{ duration: 1.2, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
       >
         <div className="story-album">
-          <span className="story-album__folio">Aarav &amp; Kavya · 2027</span>
+          <span className="story-album__folio">Vignesh &amp; Jananipriya · 2026</span>
           <div className="story-album__stage">
             <AnimatePresence initial={false} custom={direction} mode="popLayout">
               <motion.button

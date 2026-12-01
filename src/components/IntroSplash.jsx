@@ -177,21 +177,21 @@ const IntroSplash = ({ showSplash, onOpening, onInteractionReady, onOpen }) => {
                   <div className="flex items-center justify-center gap-3 w-full px-4">
                     <span className="w-6 h-px bg-[#B77D27]/65" />
                     <span className="font-cinzel text-xs sm:text-sm tracking-[0.42em] text-[#95601A] uppercase font-bold">
-                      14 Feb 2027
+                      14 December 2026
                     </span>
                     <span className="w-6 h-px bg-[#B77D27]/65" />
                   </div>
                   <div className="flex flex-col items-center justify-center space-y-0.5 pt-2 w-full">
                     <h1 className="font-cormorant text-5xl sm:text-6xl text-[#68401A] font-semibold tracking-[0.015em] leading-none text-center w-full">
-                      Aarav
+                      Vignesh
                     </h1>
-                    <div className="w-full flex justify-center items-center -my-1">
+                    <div className="w-full flex justify-center items-center my-2">
                       <span className="font-cinzel text-[10px] sm:text-xs tracking-[0.34em] text-[#A56B18] font-semibold uppercase">
                         And
                       </span>
                     </div>
                     <h1 className="font-cormorant text-5xl sm:text-6xl text-[#68401A] font-semibold tracking-[0.015em] leading-none text-center w-full">
-                      Kavya
+                      Jananipriya
                     </h1>
                   </div>
                 </motion.div>

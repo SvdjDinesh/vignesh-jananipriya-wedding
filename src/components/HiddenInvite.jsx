@@ -95,7 +95,7 @@ const HiddenInvite = () => {
               means more to us than words can say, and we would be truly honoured
               to share the beginning of our forever with you.
             </p>
-            <strong>With love, Aarav &amp; Kavya</strong>
+            <strong>With love, Vignesh &amp; Jananipriya</strong>
           </div>
           <canvas
             ref={canvasRef}

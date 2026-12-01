@@ -23,7 +23,7 @@ const Botanical = ({ large = false }) => (
   </svg>
 );
 
-const Profile = ({ role, name, parents, relation }) => (
+const Profile = ({ role, name, parents, relation, place }) => (
   <motion.div className="family-story__profile" {...reveal(0.2)}>
     <p className="family-story__role">{role}</p>
     <h3 className="family-story__name">
@@ -38,7 +38,7 @@ const Profile = ({ role, name, parents, relation }) => (
         <span>&amp;</span>
         {parents[1]}
       </p>
-      <p className="family-story__place">Mysuru, Karnataka</p>
+      <p className="family-story__place">{place}</p>
     </div>
   </motion.div>
 );
@@ -78,9 +78,10 @@ const FamilyStory = () => (
       <div className="family-story__profiles">
         <Profile
           role="The Groom"
-          name="Aarav Mehta"
+          name="Vignesh"
           relation="Beloved son of"
-          parents={["Rajiv Mehta", "Sunita Mehta"]}
+          parents={["Sakkaravarthi", "Sangeetha"]}
+          place="Thiyagadurgam, Kallakurichi"
         />
         <motion.div className="family-story__and" aria-hidden="true" {...reveal(0.28, 8)}>
           <span />
@@ -89,9 +90,10 @@ const FamilyStory = () => (
         </motion.div>
         <Profile
           role="The Bride"
-          name="Kavya Rao"
+          name="Jananipriya"
           relation="Beloved daughter of"
-          parents={["Vikram Rao", "Meera Rao"]}
+          parents={["Ramesh", "Kavitha"]}
+          place="Attur, Salem"
         />
       </div>
       <motion.div className="family-story__closing" {...reveal(0.36, 8)}>

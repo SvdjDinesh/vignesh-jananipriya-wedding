@@ -6,25 +6,31 @@ import {
   Heart,
   MapPin,
   Navigation,
-  Sparkles,
 } from "lucide-react";
 
 const BASE = import.meta.env.BASE_URL;
 
-const VENUE_ADDRESS = "742 Willow Lane, Austin, Texas 78701";
-const VENUE_NAME = "Evergreen Pavilion";
-const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${VENUE_NAME}, ${VENUE_ADDRESS}`)}`;
-const MAPS_EMBED = `https://www.google.com/maps?q=${encodeURIComponent(`${VENUE_NAME}, ${VENUE_ADDRESS}`)}&output=embed`;
-const CALENDAR_LINK = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aarav%20%26%20Kavya%20Wedding%20Ceremony&dates=20270214T160000/20270214T180000&location=${encodeURIComponent(`${VENUE_NAME}, ${VENUE_ADDRESS}`)}`;
+const VENUE_ADDRESS = "Salem main road, Kallakurichi";
+const VENUE_NAME = "VAS a/c Mahal";
+const MAPS_LINK = "https://maps.app.goo.gl/3mZWeAv1eULJXhHPA";
+// Official Google Maps embed for VAS Thirumana Mahal
+const MAPS_EMBED =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3906.5414728637215!2d78.95844129999999!3d11.726853799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bab66f1410b4e17%3A0x734e76cb0976f108!2sVAS%20Thirumana%20Mahal!5e0!3m2!1sen!2sin!4v1796138671177!5m2!1sen!2sin";
+const CALENDAR_LINK = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=Vignesh%20%26%20Jananipriya%20Wedding&dates=20261213T180000/20261214T073000&location=${encodeURIComponent(`${VENUE_NAME}, ${VENUE_ADDRESS}`)}`;
 
 const CALENDAR_WEEK = [
-  { day: "Thu", date: 11 },
-  { day: "Fri", date: 12 },
-  { day: "Sat", date: 13 },
-  { day: "Sun", date: 14, wedding: true },
-  { day: "Mon", date: 15 },
-  { day: "Tue", date: 16 },
-  { day: "Wed", date: 17 },
+  { day: "Thu", date: 10 },
+  { day: "Fri", date: 11 },
+  { day: "Sat", date: 12 },
+  { day: "Sun", date: 13, wedding: true },
+  { day: "Mon", date: 14, wedding: true },
+  { day: "Tue", date: 15 },
+  { day: "Wed", date: 16 },
+];
+
+const PROGRAMS = [
+  { date: "13 Dec · Sunday", name: "Reception", time: "From 6:00 PM onwards" },
+  { date: "14 Dec · Monday", name: "Muhurtham", time: "6:00 AM – 7:30 AM" },
 ];
 
 const reveal = (delay = 0, offset = 24) => ({
@@ -68,16 +74,16 @@ const WeddingDetails = () => (
         <div className="wedding-details__left">
           <motion.div className="wedding-date-feature" {...reveal(0.08)}>
             <div className="wedding-date-feature__day">
-              <span>Sunday</span>
+              <span>Monday</span>
             </div>
             <div className="wedding-date-feature__copy">
-              <h3>14 Feb 2027</h3>
+              <h3>14 Dec 2026</h3>
               <span>Two hearts, one beautiful beginning</span>
             </div>
           </motion.div>
           <motion.div className="wedding-calendar" {...reveal(0.16)}>
             <div className="wedding-calendar__heading">
-              <span>February</span>
+              <span>December</span>
             </div>
             <div className="wedding-calendar__weekdays">
               {CALENDAR_WEEK.map(({ day }) => (
@@ -94,6 +100,16 @@ const WeddingDetails = () => (
                 </div>
               ))}
             </div>
+            <div className="wedding-calendar__events">
+              {PROGRAMS.map(({ date, name, time }) => (
+                <div key={name}>
+                  <Heart aria-hidden="true" />
+                  <span>{date}</span>
+                  <strong>{name}</strong>
+                  <em>{time}</em>
+                </div>
+              ))}
+            </div>
             <a
               className="wedding-calendar__action"
               href={CALENDAR_LINK}
@@ -104,33 +120,21 @@ const WeddingDetails = () => (
               Add to calendar
             </a>
           </motion.div>
-          <motion.div className="wedding-fact wedding-fact--time" {...reveal(0.22)}>
-            <Clock size={21} strokeWidth={1.4} />
-            <div>
-              <p>Ceremony Time</p>
-              <h3>4:00 PM – 6:00 PM</h3>
-            </div>
-          </motion.div>
-          <motion.aside className="wedding-dress-code" {...reveal(0.26, 14)}>
-            <span className="wedding-dress-code__icon" aria-hidden="true">
-              <Sparkles />
-            </span>
-            <div className="wedding-dress-code__copy">
-              <p>Dress Code</p>
-              <strong>Come as you feel most comfortable</strong>
-              <span>
-                We will be dressed in festive garden attire. Please wear whatever
-                makes you feel comfortable and ready to celebrate with us.
-              </span>
-              <div className="wedding-dress-code__signatures" aria-hidden="true">
-                <i>Garden</i>
-                <b>✦</b>
-                <i>Festive</i>
-                <b>✦</b>
-                <i>Comfortable</i>
+          {PROGRAMS.map(({ date, name, time }, index) => (
+            <motion.div
+              key={name}
+              className="wedding-fact wedding-fact--time"
+              {...reveal(0.22 + index * 0.04)}
+            >
+              <Clock size={21} strokeWidth={1.4} />
+              <div>
+                <p>
+                  {name} · {date}
+                </p>
+                <h3>{time}</h3>
               </div>
-            </div>
-          </motion.aside>
+            </motion.div>
+          ))}
         </div>
         <div className="wedding-details__right">
           <motion.div className="wedding-facts" {...reveal(0.24)}>

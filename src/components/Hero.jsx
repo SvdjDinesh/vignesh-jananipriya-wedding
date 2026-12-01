@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 const BASE = import.meta.env.BASE_URL;
 
-const WEDDING_TIMESTAMP = new Date("2027-02-14T22:00:00Z").getTime();
+const WEDDING_TIMESTAMP = new Date("2026-12-14T00:30:00Z").getTime(); // 14 Dec 2026, 6:00 AM IST
 
 const getTimeLeft = () => {
   const diff = WEDDING_TIMESTAMP - Date.now();
@@ -58,7 +58,7 @@ const Hero = ({ isVisible = true }) => {
   return (
     <section
       className="invitation-hero"
-      aria-label="Wedding invitation for Aarav Mehta and Kavya Rao"
+      aria-label="Wedding invitation for Vignesh and Jananipriya"
     >
       <picture>
         <source
@@ -112,7 +112,7 @@ const Hero = ({ isVisible = true }) => {
       <header className="invitation-hero__heading">
         <motion.img
           src={`${BASE}assets/optimized/intro/logo.webp`}
-          alt="Aarav and Kavya monogram"
+          alt="Vignesh and Jananipriya monogram"
           className="invitation-hero__monogram"
           loading="eager"
           {...reveal(0.2, isVisible, -8)}
@@ -128,7 +128,7 @@ const Hero = ({ isVisible = true }) => {
           className="invitation-hero__name invitation-hero__groom"
           {...reveal(0.56, isVisible)}
         >
-          <span className="hero-name__initial">A</span>arav Mehta
+          <span className="hero-name__initial">Vignesh</span>
         </motion.h1>
         <motion.div
           className="invitation-hero__ampersand"
@@ -142,7 +142,7 @@ const Hero = ({ isVisible = true }) => {
           className="invitation-hero__name invitation-hero__bride"
           {...reveal(0.86, isVisible)}
         >
-          <span className="hero-name__initial">K</span>avya Rao
+          <span className="hero-name__initial">Jananipriya</span>
         </motion.h2>
         {countdownItems && (
           <motion.div
