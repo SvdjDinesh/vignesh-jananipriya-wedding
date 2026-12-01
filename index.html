@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/assets/optimized/meta/thumbnail.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#f5ead8" />
+    <title>Aarav Mehta &amp; Kavya Rao | Wedding Invitation</title>
+    <style>
+      #initial-loader {
+        position: fixed;
+        z-index: 9999;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: #f5ead8;
+        color: #68431c;
+        font: 600 12px/1.2 Georgia, serif;
+        letter-spacing: 0.14em;
+        transition: opacity 0.25s ease, visibility 0.25s ease;
+      }
+      #initial-loader.is-ready {
+        opacity: 0;
+        visibility: hidden;
+      }
+    </style>
+
+    <!-- Critical opening-envelope artwork -->
+    <link rel="preload" as="image" href="/assets/optimized/intro/envelope-split.webp" type="image/webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="/assets/optimized/intro/envelope-top-v.webp" type="image/webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="/assets/optimized/intro/envelope-bottom-v.webp" type="image/webp" fetchpriority="high" />
+    <!-- Prepare the next section before the visitor begins scrolling -->
+    <link rel="preload" as="image" href="/assets/optimized/backgrounds/family-mobile.webp" type="image/webp" media="(max-width: 899px)" />
+    <link rel="preload" as="image" href="/assets/optimized/backgrounds/family-desktop.webp" type="image/webp" media="(min-width: 900px)" />
+
+    <meta
+      name="description"
+      content="With joyful hearts, we invite you to celebrate the wedding of Aarav Mehta and Kavya Rao on 14 February 2027 at Evergreen Pavilion in Austin, Texas."
+    />
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Aarav &amp; Kavya Wedding" />
+    <meta property="og:title" content="Aarav &amp; Kavya | Wedding Invitation" />
+    <meta
+      property="og:description"
+      content="Join us on 14 February 2027 at Evergreen Pavilion in Austin, Texas, as Aarav and Kavya begin their forever."
+    />
+    <meta property="og:image" content="/assets/optimized/meta/thumbnail.webp" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="1680" />
+    <meta property="og:image:height" content="945" />
+    <meta property="og:image:alt" content="Wedding invitation for Aarav Mehta and Kavya Rao" />
+
+    <!-- X / Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aarav &amp; Kavya | Wedding Invitation" />
+    <meta
+      name="twitter:description"
+      content="Celebrate with Aarav and Kavya on 14 February 2027 at Evergreen Pavilion, Austin, Texas."
+    />
+    <meta name="twitter:image" content="/assets/optimized/meta/thumbnail.webp" />
+    <meta name="twitter:image:alt" content="Wedding invitation for Aarav Mehta and Kavya Rao" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Cinzel:wght@400;500;600;700;800&family=Corinthia:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Herr+Von+Muellerhoff&family=Inter:wght@300;400;500;600;700&family=Parisienne&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#2A080C] text-[#FDFBF7] antialiased selection:bg-[#D4AF37]/30 selection:text-[#FFF8E7] overflow-x-hidden">
+    <div id="initial-loader" role="status" aria-live="polite">Loading...</div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
